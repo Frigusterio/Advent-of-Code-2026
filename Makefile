@@ -4,7 +4,7 @@ EXECUTABLES := $(SRC:.cc=.x)
 all: $(EXECUTABLES)
 
 %.x: %.cc
-	g++ -O3 -o $@ $<
+	g++ -std=c++23 -O3 -o $@ $<
 
 clean:
 	rm -f *.x
